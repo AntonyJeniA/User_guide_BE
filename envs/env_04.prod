@@ -1,0 +1,19 @@
+UPLOAD_FOLDER=/uploads
+
+BASE_URL='https://mnserviceproviders.com/api/'
+
+
+ENVIRONMENT='production'
+
+DB_HOST=mnserviceproviders.com
+DB_PORT=30001
+DB_USER=devpurtainet_admin_usr
+DB_PASS=rl~y5+1l8)[q;3D
+DB_NAME=devpurtainet_khaam
+
+
+# DB_HOST=billing-app-db
+# DB_PORT=3306
+# DB_USER=root
+# DB_PASS=root
+# DB_NAME=user_guide
